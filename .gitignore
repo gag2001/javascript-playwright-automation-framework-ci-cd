@@ -3,3 +3,4 @@ test-results/
 playwright-report/
 .codemie/
 .vscode/
+.playwright-mcp/
