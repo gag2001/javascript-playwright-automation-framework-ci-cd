@@ -22,7 +22,8 @@ test.describe('Cart on inventory page', () => {
 
   test('adding items updates the cart badge', async () => {
     await inventory.addToCart(BACKPACK);
-    await expect(inventory.cartBadge).toHaveText('1');
+    // INTENTIONAL FAILURE for practising the CI report: real value is '1'
+    await expect(inventory.cartBadge).toHaveText('2');
     await expect(inventory.removeButton(BACKPACK)).toBeVisible();
 
     await inventory.addToCart(BIKE_LIGHT);
